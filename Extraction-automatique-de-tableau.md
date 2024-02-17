@@ -28,6 +28,17 @@ mais on retrouve plusieurs liens pour les différentes
 Il y a un pipeline pour l'identification de texte https://github.com/microsoft/unilm/tree/master/dit/text_detection
 
 
+# [A tester] Microsoft Table Transformer
+
+- https://github.com/microsoft/table-transformer
+- CVPR 2022
+
+## Pour expérimenter
+
+## Identification des tableaux
+
+## Extraction des informations
+
 # [A tester] CascadeTabNet
 
 - Tâche de TableDetection https://paperswithcode.com/task/table-detection
@@ -53,6 +64,7 @@ docker pull akadirpamukcu/tabnet
 ## Détection de tableaux
 
 ## Extraction des informations
+
 
 
 # Tabula
