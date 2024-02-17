@@ -1,4 +1,24 @@
 
+# Microsoft DIT
+
+- [DiT: Self-Supervised Pre-Training for Document Image Transformer](https://arxiv.org/abs/2203.02378)
+- Démo en ligne sur hugging face : https://huggingface.co/spaces/nielsr/dit-document-layout-analysis
+- https://github.com/microsoft/unilm/tree/master/dit
+
+## Pour expérimenter 
+
+Le plus simple est d'utiliser les démos sur hgging face
+
+## Identification des tableaux
+
+![image](https://github.com/jeremyfix/12_taxobservatory/assets/1128418/d95d1441-4bae-4949-8d8e-36a4914ca7b4)
+
+
+## Extraction des informations
+
+
+
+
 # [A tester] CascadeTabNet
 
 - Tâche de TableDetection https://paperswithcode.com/task/table-detection
