@@ -76,7 +76,6 @@ Processing samples/PDFs/TIM_2020_CbCR_1.pdf
 <TableList n=2>
 Processing samples/PDFs/Yara_2022_CbCR_4-13.pdf
 <TableList n=0>
-<TableList n=2>
 Processing samples/PDFs/Yokohama_2021_CbCR_2.pdf 
 <TableList n=0>
 Processing samples/PDFs/TotalEnergies_2020_CbCR_1-8.pdf
@@ -88,5 +87,32 @@ Processing samples/PDFs/Vodacom_2021_CbCR_27-30.pdf
 Processing samples/PDFs/Yara_2019_CbCR_2-4.pdf
 <TableList n=0>
 ```
+
+## Extraction automatique des valeurs
+
+Etant donné les quelques PDFs ci-dessus pour lesquels des tableaux sont détectés. 
+
+Si une table est détectée, on peut itérer sur ses valeurs, l'exporter en dataframe pandas, html, markdown , etc... quelques examples ci-dessous
+
+### TIM_2021_CbCR_1.pdf
+
+|    | 0                  | 1        |
+|---:|:-------------------|:---------|
+|  0 | 2021               | 2020     |
+|    |                    | 2019     |
+|  1 | Argentina          | —        |
+|    | —                  | —        |
+|  2 | Austria            | 0,02     |
+|    |  0,06              | (0,02)   |
+|  3 | Belgium            | 0,02     |
+|    |  0,02              | 0,02     |
+| .. | .......            | .....    |
+|    | —                  | —        |
+| 27 | Venezuela          | —        |
+|    |  0,04              | 0,01     |
+| 28 | Totali             | (223,36) |
+|    |  241,57            | 117,36   |
+
+
 
 
