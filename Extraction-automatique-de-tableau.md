@@ -33,3 +33,60 @@ On obtient alors :
 
 ![image](https://github.com/jeremyfix/12_taxobservatory/assets/1128418/9dcce754-ef4a-45c7-9423-fae4a6eac275)
 
+# Camelot-py 
+
+- Librairie python [camelot-py](https://github.com/camelot-dev/camelot/)
+
+```
+python -m pip install camelot-py
+```
+
+puis simplement
+
+```
+import camelot
+
+tables = camelot.read_pdf(filepath)
+```
+
+## Détection automatique des tableaux
+
+- les résultats sont assez décevants. Sur l'example_set de Kane du 12/02, aucune table n'est détectée !  alors que la table du [PDF fourni en example](https://github.com/camelot-dev/camelot/blob/master/docs/_static/pdf/foo.pdf) par camelot est bien détectée. 
+
+-  sur un plus grand jeu de PDFs, les données mises à disposition par Guliana, il y a parfois des tables détectées mais en général rien du tout.
+
+```
+Processing samples/PDFs/Yara_2020_CbCR_3-7.pdf 
+<TableList n=0>
+Processing samples/PDFs/Wesfarmers_2021_CbCR_5.pdf
+<TableList n=0>
+Processing samples/PDFs/Telenor_2019_CbCR_16.pdf                                 
+<TableList n=0>                              
+Processing samples/PDFs/Telenor_2018_CbCR_31.pdf                             
+<TableList n=1>
+Processing samples/PDFs/TKH_2020_CbCR_52.pdf
+openjpeg warning: unspec CS. 3 components. Assuming data RGB.
+openjpeg warning: unspec CS. 3 components. Assuming data RGB.
+openjpeg warning: unspec CS. 3 components. Assuming data RGB.
+openjpeg warning: unspec CS. 3 components. Assuming data RGB.
+<TableList n=1>
+Processing samples/PDFs/TIM_2019_CbCR_1.pdf    
+<TableList n=2>
+Processing samples/PDFs/TIM_2020_CbCR_1.pdf
+<TableList n=2>
+Processing samples/PDFs/Yara_2022_CbCR_4-13.pdf
+<TableList n=0>
+<TableList n=2>
+Processing samples/PDFs/Yokohama_2021_CbCR_2.pdf 
+<TableList n=0>
+Processing samples/PDFs/TotalEnergies_2020_CbCR_1-8.pdf
+<TableList n=0>
+Processing samples/PDFs/Vopak_2022_CbCR_1.pdf
+<TableList n=0>
+Processing samples/PDFs/Vodacom_2021_CbCR_27-30.pdf
+<TableList n=0>
+Processing samples/PDFs/Yara_2019_CbCR_2-4.pdf
+<TableList n=0>
+```
+
+
