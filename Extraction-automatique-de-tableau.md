@@ -1,12 +1,18 @@
 
 # [A tester] CascadeTabNet
 
-Disponible ici : https://github.com/DevashishPrasad/CascadeTabNet
+- Tâche de TableDetection https://paperswithcode.com/task/table-detection
+- Disponible ici : https://github.com/DevashishPrasad/CascadeTabNet
 
 D'un papier publié à CVPR 2020 d'un workshop sur l'analyse de structure de documents https://cvpr2020text.wordpress.com/
 
 ## Pour expérimenter
 
+Le plus simple est d'utiliser l'image docker 
+
+```
+docker pull akadirpamukcu/tabnet
+```
 
 ## Détection de tableaux
 
