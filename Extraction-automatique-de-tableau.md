@@ -43,7 +43,7 @@ Il y a un pipeline pour l'identification de texte https://github.com/microsoft/u
 # Table detection with Yolov8s foduucom
 
 - https://huggingface.co/foduucom/table-detection-and-extraction
-
+- dans la catégorie "Table extraction" sur Hugging Face https://huggingface.co/models?other=table+extraction
 
 # [A tester] CascadeTabNet
 
