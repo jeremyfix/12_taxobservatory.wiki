@@ -3,6 +3,8 @@
 
 Disponible ici : https://github.com/DevashishPrasad/CascadeTabNet
 
+D'un papier publié à CVPR 2020 d'un workshop sur l'analyse de structure de documents https://cvpr2020text.wordpress.com/
+
 ## Pour expérimenter
 
 
