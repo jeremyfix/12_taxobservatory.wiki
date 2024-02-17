@@ -32,6 +32,7 @@ Il y a un pipeline pour l'identification de texte https://github.com/microsoft/u
 
 - https://github.com/microsoft/table-transformer
 - CVPR 2022
+- https://huggingface.co/docs/transformers/main/model_doc/table-transformer
 
 ## Pour expérimenter
 
