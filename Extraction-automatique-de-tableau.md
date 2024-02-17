@@ -33,9 +33,14 @@ On obtient alors :
 
 ![image](https://github.com/jeremyfix/12_taxobservatory/assets/1128418/9dcce754-ef4a-45c7-9423-fae4a6eac275)
 
+
+
 # Camelot-py 
 
+
 - Librairie python [camelot-py](https://github.com/camelot-dev/camelot/)
+
+## Pour expérimenter
 
 ```
 python -m pip install camelot-py
@@ -48,6 +53,8 @@ import camelot
 
 tables = camelot.read_pdf(filepath)
 ```
+
+il y a aussi une interface web Excalibur.
 
 ## Détection automatique des tableaux
 
