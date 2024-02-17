@@ -33,6 +33,7 @@ Il y a un pipeline pour l'identification de texte https://github.com/microsoft/u
 - https://github.com/microsoft/table-transformer
 - CVPR 2022
 - https://huggingface.co/docs/transformers/main/model_doc/table-transformer
+- Notebook jupyter avec pipeline complet jusqu'à OCR: https://github.com/NielsRogge/Transformers-Tutorials/blob/master/Table%20Transformer/Inference_with_Table_Transformer_(TATR)_for_parsing_tables.ipynb
 
 ## Pour expérimenter
 
