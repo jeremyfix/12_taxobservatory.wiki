@@ -13,6 +13,13 @@ D'un papier publié à CVPR 2020 d'un workshop sur l'analyse de structure de doc
 ## Extraction des informations
 
 
+# [A tester] Modèle de langue Mistral ou autre, en utilisant ollama2 ?
+
+## Détection de tableaux
+
+## Extraction des informations
+
+
 # Tabula
 
 Outil java, disponible ici : https://github.com/tabulapdf/tabula
