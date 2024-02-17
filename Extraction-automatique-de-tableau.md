@@ -96,6 +96,12 @@ Si une table est détectée, on peut itérer sur ses valeurs, l'exporter en data
 
 ### TIM_2021_CbCR_1.pdf
 
+![image](https://github.com/jeremyfix/12_taxobservatory/assets/1128418/0ac5cdb3-0e00-4ec2-bb4d-249e75fba8ab)
+
+
+Le format n'est pas le bon, il y a 2 colonnes détectées au lieu de 3
+
+
 |    | 0                  | 1        |
 |---:|:-------------------|:---------|
 |  0 | 2021               | 2020     |
